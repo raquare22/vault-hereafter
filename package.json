@@ -1,0 +1,33 @@
+{
+  "name": "vault-hereafter",
+  "version": "1.0.0",
+  "description": "Digital Life Vault — Password Manager with Recovery Key & Shamir's Secret Sharing. AES-256-GCM encrypted, zero-knowledge architecture.",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.1",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.2"
+  },
+  "keywords": [
+    "password-manager",
+    "encryption",
+    "aes-256",
+    "zero-knowledge",
+    "digital-legacy",
+    "shamir-secret-sharing",
+    "recovery-key",
+    "crypto-inheritance"
+  ],
+  "author": "raquare22",
+  "license": "MIT"
+}
